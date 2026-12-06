@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" role="img" aria-label="Research and Engineering Stack: Deep Learning and Scientific Computing, Core Languages and Systems, Applied Engineering and Interface Platforms">
+  <defs>
+    <radialGradient id="stk-bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#0d2226"/>
+      <stop offset="100%" stop-color="#050b0f"/>
+    </radialGradient>
+
+    <linearGradient id="stk-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#70efb9" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38e8ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#70efb9" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="chip-bg-em" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2622"/>
+      <stop offset="100%" stop-color="#081619"/>
+    </linearGradient>
+
+    <linearGradient id="chip-bg-cy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b222c"/>
+      <stop offset="100%" stop-color="#07131a"/>
+    </linearGradient>
+
+    <linearGradient id="scan-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70efb9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#70efb9" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#38e8ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="stk-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#132b28" stroke-width="0.6"/>
+    </pattern>
+
+    <filter id="stk-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="stk-clip">
+      <rect width="900" height="252" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .chip-pulse {
+      animation: chipBreath 3.6s ease-in-out infinite;
+    }
+    .dot-pulse {
+      animation: dotGlow 2.4s ease-in-out infinite;
+    }
+    .sweep-bar {
+      animation: sweepX 6.5s ease-in-out infinite;
+    }
+    @keyframes chipBreath {
+      0%, 100% { stroke-opacity: 0.45; }
+      50% { stroke-opacity: 0.95; }
+    }
+    @keyframes dotGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes sweepX {
+      0% { transform: translateX(-180px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .chip-pulse, .dot-pulse, .sweep-bar { animation: none; }
+    }
+  </style>
+
+  <!-- Background & Sweeping Beam -->
+  <g clip-path="url(#stk-clip)">
+    <rect width="900" height="252" fill="url(#stk-bg)"/>
+    <rect width="900" height="252" fill="url(#stk-grid)"/>
+    <rect class="sweep-bar" x="0" y="0" width="160" height="252" fill="url(#scan-sweep)"/>
+  </g>
+
+  <!-- Outer Frame & HUD Corner Brackets -->
+  <rect x="0.7" y="0.7" width="898.6" height="250.6" rx="12" fill="none" stroke="url(#stk-border)" stroke-width="1"/>
+  <g stroke="#70efb9" stroke-width="1.8" fill="none" opacity="0.8">
+    <path d="M14 24 V12 H26"/>
+    <path d="M874 12 H886 V24"/>
+    <path d="M14 228 V240 H26"/>
+    <path d="M874 240 H886 V228"/>
+  </g>
+
+  <!-- Top Telemetry Header -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6">
+    <text x="28" y="26" fill="#6de9b7">STACK // COMPUTE &amp; SYSTEMS MATRIX</text>
+    <text x="872" y="26" text-anchor="end" fill="#548d7e">20 MODULES ONLINE</text>
+  </g>
+
+  <!-- 01 // DEEP LEARNING & SCIENTIFIC COMPUTING -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="28" y="51" font-size="10" font-weight="600" letter-spacing="1.5" fill="#70efb9">01 // DEEP LEARNING &amp; SCIENTIFIC COMPUTING</text>
+
+    <g transform="translate(28, 61)" font-size="11" font-weight="600">
+      <!-- PyTorch (78) -->
+      <rect x="0" y="0" width="78" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:0s"/>
+      <circle cx="11" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" filter="url(#stk-glow)"/>
+      <text x="20" y="18.5" fill="#e6f7f2">PyTorch</text>
+
+      <!-- Torchvision (106) -->
+      <rect x="86" y="0" width="106" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-0.25s"/>
+      <circle cx="97" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-0.25s" filter="url(#stk-glow)"/>
+      <text x="106" y="18.5" fill="#e6f7f2">Torchvision</text>
+
+      <!-- Hugging Face (114) -->
+      <rect x="200" y="0" width="114" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-0.5s"/>
+      <circle cx="211" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-0.5s" filter="url(#stk-glow)"/>
+      <text x="220" y="18.5" fill="#e6f7f2">Hugging Face</text>
+
+      <!-- NumPy (66) -->
+      <rect x="322" y="0" width="66" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-0.75s"/>
+      <circle cx="333" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-0.75s" filter="url(#stk-glow)"/>
+      <text x="342" y="18.5" fill="#e6f7f2">NumPy</text>
+
+      <!-- SciPy (66) -->
+      <rect x="396" y="0" width="66" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-1.0s"/>
+      <circle cx="407" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.0s" filter="url(#stk-glow)"/>
+      <text x="416" y="18.5" fill="#e6f7f2">SciPy</text>
+
+      <!-- Scikit-Learn (114) -->
+      <rect x="470" y="0" width="114" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-1.25s"/>
+      <circle cx="481" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.25s" filter="url(#stk-glow)"/>
+      <text x="490" y="18.5" fill="#e6f7f2">Scikit-Learn</text>
+
+      <!-- OpenCV (72) -->
+      <rect x="592" y="0" width="72" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-1.5s"/>
+      <circle cx="603" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.5s" filter="url(#stk-glow)"/>
+      <text x="612" y="18.5" fill="#e6f7f2">OpenCV</text>
+
+      <!-- Weights & Biases (142) -->
+      <rect x="672" y="0" width="142" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#70efb9" stroke-width="1" class="chip-pulse" style="animation-delay:-1.75s"/>
+      <circle cx="683" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.75s" filter="url(#stk-glow)"/>
+      <text x="692" y="18.5" fill="#e6f7f2">Weights &amp; Biases</text>
+    </g>
+  </g>
+
+  <!-- 02 // CORE LANGUAGES & SYSTEMS -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="28" y="118" font-size="10" font-weight="600" letter-spacing="1.5" fill="#38e8ff">02 // CORE LANGUAGES &amp; SYSTEMS</text>
+
+    <g transform="translate(28, 128)" font-size="11" font-weight="600">
+      <!-- Python (76) -->
+      <rect x="0" y="0" width="76" height="29" rx="6" fill="url(#chip-bg-cy)" stroke="#38e8ff" stroke-width="1" class="chip-pulse" style="animation-delay:-0.3s"/>
+      <circle cx="11" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" filter="url(#stk-glow)"/>
+      <text x="20" y="18.5" fill="#e3f7fc">Python</text>
+
+      <!-- TypeScript (106) -->
+      <rect x="86" y="0" width="106" height="29" rx="6" fill="url(#chip-bg-cy)" stroke="#38e8ff" stroke-width="1" class="chip-pulse" style="animation-delay:-0.6s"/>
+      <circle cx="97" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-0.6s" filter="url(#stk-glow)"/>
+      <text x="106" y="18.5" fill="#e3f7fc">TypeScript</text>
+
+      <!-- C (48) -->
+      <rect x="202" y="0" width="48" height="29" rx="6" fill="url(#chip-bg-cy)" stroke="#38e8ff" stroke-width="1" class="chip-pulse" style="animation-delay:-0.9s"/>
+      <circle cx="213" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-0.9s" filter="url(#stk-glow)"/>
+      <text x="223" y="18.5" fill="#e3f7fc">C</text>
+
+      <!-- Dart (64) -->
+      <rect x="260" y="0" width="64" height="29" rx="6" fill="url(#chip-bg-cy)" stroke="#38e8ff" stroke-width="1" class="chip-pulse" style="animation-delay:-1.2s"/>
+      <circle cx="271" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-1.2s" filter="url(#stk-glow)"/>
+      <text x="280" y="18.5" fill="#e3f7fc">Dart</text>
+
+      <!-- Git (58) -->
+      <rect x="334" y="0" width="58" height="29" rx="6" fill="url(#chip-bg-cy)" stroke="#38e8ff" stroke-width="1" class="chip-pulse" style="animation-delay:-1.5s"/>
+      <circle cx="345" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-1.5s" filter="url(#stk-glow)"/>
+      <text x="354" y="18.5" fill="#e3f7fc">Git</text>
+
+      <!-- Linux (70) -->
+      <rect x="402" y="0" width="70" height="29" rx="6" fill="url(#chip-bg-cy)" stroke="#38e8ff" stroke-width="1" class="chip-pulse" style="animation-delay:-1.8s"/>
+      <circle cx="413" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-1.8s" filter="url(#stk-glow)"/>
+      <text x="422" y="18.5" fill="#e3f7fc">Linux</text>
+    </g>
+  </g>
+
+  <!-- 03 // APPLIED ENGINEERING & INTERFACE PLATFORMS -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="28" y="185" font-size="10" font-weight="600" letter-spacing="1.5" fill="#a7f3d0">03 // APPLIED ENGINEERING &amp; INTERFACE PLATFORMS</text>
+
+    <g transform="translate(28, 195)" font-size="11" font-weight="600">
+      <!-- Next.js (82) -->
+      <rect x="0" y="0" width="82" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#6de9b7" stroke-width="1" class="chip-pulse" style="animation-delay:-0.2s"/>
+      <circle cx="11" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" filter="url(#stk-glow)"/>
+      <text x="20" y="18.5" fill="#eef8f5">Next.js</text>
+
+      <!-- Flutter (82) -->
+      <rect x="92" y="0" width="82" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#6de9b7" stroke-width="1" class="chip-pulse" style="animation-delay:-0.5s"/>
+      <circle cx="103" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-0.5s" filter="url(#stk-glow)"/>
+      <text x="112" y="18.5" fill="#eef8f5">Flutter</text>
+
+      <!-- Tailwind CSS (118) -->
+      <rect x="184" y="0" width="118" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#6de9b7" stroke-width="1" class="chip-pulse" style="animation-delay:-0.8s"/>
+      <circle cx="195" cy="14.5" r="2.4" fill="#38e8ff" class="dot-pulse" style="animation-delay:-0.8s" filter="url(#stk-glow)"/>
+      <text x="204" y="18.5" fill="#eef8f5">Tailwind CSS</text>
+
+      <!-- Bun (58) -->
+      <rect x="312" y="0" width="58" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#6de9b7" stroke-width="1" class="chip-pulse" style="animation-delay:-1.1s"/>
+      <circle cx="323" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.1s" filter="url(#stk-glow)"/>
+      <text x="332" y="18.5" fill="#eef8f5">Bun</text>
+
+      <!-- Firebase (90) -->
+      <rect x="380" y="0" width="90" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#6de9b7" stroke-width="1" class="chip-pulse" style="animation-delay:-1.4s"/>
+      <circle cx="391" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.4s" filter="url(#stk-glow)"/>
+      <text x="400" y="18.5" fill="#eef8f5">Firebase</text>
+
+      <!-- Vercel (76) -->
+      <rect x="480" y="0" width="76" height="29" rx="6" fill="url(#chip-bg-em)" stroke="#6de9b7" stroke-width="1" class="chip-pulse" style="animation-delay:-1.7s"/>
+      <circle cx="491" cy="14.5" r="2.4" fill="#70efb9" class="dot-pulse" style="animation-delay:-1.7s" filter="url(#stk-glow)"/>
+      <text x="500" y="18.5" fill="#eef8f5">Vercel</text>
+    </g>
+  </g>
+</svg>
