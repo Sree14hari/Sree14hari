@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner1.png" alt="Sreehari R Banner" width="100%">
+ <img src="neural-circuits.svg" width="100%" alt="Sreehari R — Mechanistic Interpretability" />
 
 ### AI Researcher · Systems Builder
 **Mechanistic Interpretability · Explainable AI (XAI) · Trustworthy Deep Learning**
@@ -53,7 +53,12 @@ Alongside academic research, I co-founded **R3CTR** and build high-impact platfo
 </tr>
 </table>
 
----
+<div align="center">
+<img src="signal.svg" width="100%" alt="Illustrative animated activation trace" />
+</div>
+
+
+
 
 ## 📄 Selected Publications & Manuscripts
 
