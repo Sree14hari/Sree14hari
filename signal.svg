@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" role="img" aria-label="Dual-channel animated activation and entropy trace">
+  <defs>
+    <linearGradient id="sig-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060d12"/>
+      <stop offset="50%" stop-color="#0b1a1f"/>
+      <stop offset="100%" stop-color="#060d12"/>
+    </linearGradient>
+
+    <linearGradient id="sig-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#224a42"/>
+      <stop offset="50%" stop-color="#70efb9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#224a42"/>
+    </linearGradient>
+
+    <filter id="sig-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="sig-grid" width="30" height="32" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V32" fill="none" stroke="#132b28" stroke-width="0.6"/>
+    </pattern>
+
+    <path id="wave-ch1" d="M120 32 H175 L185 24 195 39 205 32 H265 L275 14 285 50 295 32 H360 L370 10 380 54 390 32 H460 L470 21 480 43 490 32 H560 L570 12 580 52 590 32 H665 L675 23 685 40 695 32 H780"/>
+    <path id="wave-ch2" d="M120 32 H215 L225 27 235 37 245 32 H315 L325 19 335 44 345 32 H415 L425 25 435 39 445 32 H515 L525 16 535 47 545 32 H615 L625 26 635 38 645 32 H720 L730 22 740 41 750 32 H780"/>
+  </defs>
+
+  <style>
+    .trace-1 {
+      stroke-dasharray: 95 720;
+      animation: scan1 3.8s linear infinite;
+    }
+    .trace-2 {
+      stroke-dasharray: 70 745;
+      animation: scan2 4.6s linear infinite;
+    }
+    .dot-blink {
+      animation: blink 2s ease-in-out infinite;
+    }
+    @keyframes scan1 {
+      to { stroke-dashoffset: -815; }
+    }
+    @keyframes scan2 {
+      to { stroke-dashoffset: -815; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .trace-1, .trace-2, .dot-blink { animation: none; }
+    }
+  </style>
+
+  <rect width="900" height="64" rx="8" fill="url(#sig-bg)"/>
+  <rect width="900" height="64" rx="8" fill="url(#sig-grid)"/>
+  <rect x="0.6" y="0.6" width="898.8" height="62.8" rx="8" fill="none" stroke="url(#sig-border)" stroke-width="1"/>
+
+  <!-- Baseline traces -->
+  <use href="#wave-ch2" fill="none" stroke="#1b3e4a" stroke-width="1"/>
+  <use href="#wave-ch1" fill="none" stroke="#234d42" stroke-width="1.1"/>
+
+  <!-- Animated glowing sweeps -->
+  <g filter="url(#sig-glow)" fill="none" stroke-linecap="round">
+    <use href="#wave-ch2" stroke="#38e8ff" stroke-width="1.6" class="trace-2"/>
+    <use href="#wave-ch1" stroke="#74edb8" stroke-width="2.2" class="trace-1"/>
+  </g>
+
+  <!-- Traveling Telemetry Packet -->
+  <circle r="2.8" fill="#a7f3d0" filter="url(#sig-glow)">
+    <animateMotion dur="3.8s" repeatCount="indefinite">
+      <mpath href="#wave-ch1"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Left & Right HUD Labels -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2">
+    <circle cx="22" cy="24" r="3" fill="#74edb8" class="dot-blink"/>
+    <text x="32" y="27" fill="#74edb8">CH1 // ACT</text>
+    <circle cx="22" cy="41" r="3" fill="#38e8ff" class="dot-blink" style="animation-delay:-1s"/>
+    <text x="32" y="44" fill="#38e8ff">CH2 // ENT</text>
+
+    <text x="878" y="27" text-anchor="end" fill="#7fb5aa">HEAD_L4.H2</text>
+    <text x="878" y="44" text-anchor="end" fill="#548d7e">SYNC: 99.4%</text>
+  </g>
+</svg>
