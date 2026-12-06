@@ -69,38 +69,10 @@ Alongside academic research, I co-founded **R3CTR** and build high-impact platfo
 | **CRDA: Cross-Reasoning Disagreement Analysis for Uncertainty Quantification in Hybrid Voice Classification**  <br><br> ***S. R.***, *A. R., K. V. S., N. Sukumaran, C. M. S., S. Babu*  <br><br> Introduces Cross-Reasoning Disagreement Analysis (CRDA) to quantify predictive uncertainty through disagreement between reasoning branches in hybrid voice classification models.  <br><br> `Keywords`: *Uncertainty Quantification · Cross-Reasoning Disagreement Analysis · Hybrid Transformer Models · CoAtNet · Pathological Voice Classification* | 🌟 **Published Article**  <br><br> *ICIET '26*  <br> Ernakulam, India | [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/Sree14hari/CRDA)  <br><br> [![Paper](https://img.shields.io/badge/Paper-Published-2ea44f?style=flat-square)](https://doi.org/10.1109/ICIET70550.2026.11712867) |
 
 ## 🛠️ Research & Engineering Toolkit
-
 <div align="center">
-
-### Deep Learning & Scientific Computing
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Torchvision](https://img.shields.io/badge/Torchvision-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Weights & Biases](https://img.shields.io/badge/W&B-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
-
-### Core Languages & Systems
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Applied Engineering & Interface Platforms
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+  <img src="stack.svg" width="100%" alt="Research and Engineering Stack: Deep Learning and Scientific Computing, Core Languages and Systems, Applied Engineering and Interface Platforms" />
 </div>
 
----
 
 ## 🚀 Translational Platforms & Initiatives
 
